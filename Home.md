@@ -29,5 +29,5 @@ gcloud container clusters create \
 --num-nodes 1 \
 --zone europe-west2-a \
 --cluster-version latest \
- demo
+demo
 ```
