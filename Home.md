@@ -31,3 +31,8 @@ gcloud container clusters create \
 --cluster-version latest \
 demo
 ```
+
+##### Install tools/utilities
+```sh
+yum install -y kubectl mlocate nc
+```
