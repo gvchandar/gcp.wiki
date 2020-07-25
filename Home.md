@@ -22,7 +22,7 @@ gcloud config set compute/zone europe-west2-a
 gcloud config list
 ```
 
-#### Create K8S Cluster
+##### Create K8S Cluster
 ```sh
 gcloud container clusters create \
 --machine-type n1-standard-1 \
